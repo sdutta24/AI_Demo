@@ -1,0 +1,163 @@
+# TechCorp Leave & Attendance Policies
+
+TechCorp is committed to supporting the well-being of its employees while maintaining a high-performing and accountable work culture. This document outlines the leave entitlements, attendance expectations, and related procedures applicable to all full-time employees of TechCorp. Employees are expected to familiarise themselves with these policies and adhere to them consistently.
+
+---
+
+## General Attendance Policy
+
+### Working Hours
+
+The standard workweek at TechCorp is 40 hours, spread across 5 working days, Monday through Friday. Core hours are 10:00 AM to 4:00 PM local time, during which all employees must be available and reachable. Employees may flex their start and end times around core hours subject to prior approval from their reporting manager. Consistent failure to adhere to core hours without approval may be treated as a disciplinary matter.
+
+### Attendance Tracking
+
+All employees are required to mark their attendance daily through the TechCorp HRMS portal. Attendance must be logged at the start and end of each working day. Employees working remotely are held to the same attendance marking requirements as those working from the office. Failure to mark attendance for more than 2 consecutive working days without prior notification will be treated as unauthorised absence and may result in loss of pay for those days.
+
+### Regularisation of Attendance
+
+Employees who miss marking attendance due to system issues or genuine oversight may submit a regularisation request through the HRMS portal within 5 calendar days of the missed entry. Regularisation requests must include a brief explanation and must be approved by the reporting manager. Requests submitted after the 5-day window will not be entertained and the day will be treated as absent.
+
+### Late Arrivals
+
+Employees are expected to be available by the start of core hours. Arriving after core hours begin without prior intimation is considered a late arrival. Three late arrivals in a calendar month will be treated as half a day of casual leave. Persistent late arrivals beyond this threshold may result in disciplinary action as per the TechCorp Code of Conduct.
+
+---
+
+## Hybrid and Remote Work Attendance
+
+### Hybrid Work Model
+
+TechCorp follows a hybrid work model. All employees are required to be present in the office a minimum of 3 days per week unless their role has been explicitly approved as fully remote. Office days are to be coordinated with the reporting manager and team to ensure sufficient in-person collaboration. Employees must not treat the hybrid model as a default work-from-home arrangement.
+
+### Remote Work Days
+
+Remote work days must be planned and communicated to the reporting manager at the start of each week. Ad hoc remote work requests must be submitted at least 24 hours in advance except in cases of genuine emergency. Employees working remotely are expected to maintain the same availability, responsiveness, and productivity standards as when working from the office. Repeated non-responsiveness during remote working hours may be treated as absent.
+
+### On-Site Requirements
+
+Certain roles at TechCorp require mandatory on-site presence on specified days, particularly for client-facing teams, data centre operations, and hardware engineering. Employees in these roles will be informed of their on-site requirements at the time of onboarding or role assignment. Deviation from on-site requirements must be approved by the department head and HR in advance.
+
+---
+
+## Leave Types and Entitlements
+
+### Casual Leave
+
+Every confirmed employee is entitled to 12 casual leaves per calendar year. Casual leave is credited at the rate of 1 day per month starting from January. New joinees receive casual leave on a pro-rata basis from the month of joining. Casual leave may be availed for personal reasons, minor illness, or urgent errands. A maximum of 2 consecutive casual leave days may be taken at a time without manager approval for a longer stretch. Casual leaves cannot be carried forward beyond December 31st and any unused balance will lapse at the end of the calendar year.
+
+### Sick Leave
+
+All confirmed employees are entitled to 10 sick leaves per calendar year. Sick leave is intended for periods of illness, medical procedures, hospitalisation, or recovery. Sick leave can be applied on the same day or retrospectively within 2 working days of resumption. For sick leave extending beyond 3 consecutive days, a medical certificate from a registered medical practitioner must be submitted to HR within 5 working days of returning to work. Up to 5 unused sick leaves may be carried forward to the following calendar year. Sick leave cannot be encashed.
+
+### Earned Leave
+
+Employees accrue earned leave at the rate of 1.25 days per month, totalling 15 days per calendar year. Earned leave begins accruing after the completion of the probation period. Leave must be applied for at least 5 working days in advance and is subject to manager approval based on business requirements. Earned leave may be carried forward up to a maximum of 30 days. Any earned leave balance exceeding 30 days at the end of the financial year will be encashed at the employee's basic daily rate of pay. Earned leave can be availed for vacations, travel, personal commitments, or any other planned absence.
+
+### Compensatory Off
+
+Employees who are required to work on a designated holiday or weekend at the explicit request of their manager are entitled to a compensatory off in lieu. Compensatory off must be availed within 60 days of the date it was earned. Unused compensatory offs beyond the 60-day window will lapse and cannot be encashed or carried forward. The compensatory off request must be logged in the HRMS portal and approved by the reporting manager within 3 working days of the extra day worked.
+
+### Optional Holidays
+
+TechCorp provides 2 optional holidays per calendar year in addition to the standard list of declared public holidays. Employees may choose any 2 days from a pre-defined list of regional and cultural observances published by HR at the start of each year. Optional holidays must be applied for in advance and approved by the reporting manager. They cannot be carried forward or encashed if unused.
+
+---
+
+## Maternity and Paternity Leave
+
+### Maternity Leave
+
+Female employees who have completed a minimum of 6 months of continuous employment with TechCorp are entitled to 26 weeks of fully paid maternity leave for the first two live births. For the third child onwards, the maternity leave entitlement is 12 weeks of paid leave. Maternity leave may commence up to 8 weeks before the expected date of delivery. Employees must notify HR and their reporting manager at least 4 weeks before the intended start date and submit a medical certificate confirming the expected delivery date. Upon return from maternity leave, employees will be reinstated to their original role or an equivalent position.
+
+### Paternity Leave
+
+Male employees and non-birthing partners are entitled to 10 working days of paid paternity leave. Paternity leave must be availed within 6 months of the child's birth or legal adoption. This entitlement is applicable once per child and cannot be split across multiple separate instances. The employee must apply for paternity leave at least 2 weeks before the intended commencement date. In case of adoption, relevant legal documentation must be submitted to HR.
+
+### Miscarriage and Medical Leave
+
+Employees who experience a miscarriage or undergo related medical procedures are entitled to 6 weeks of paid leave. This applies regardless of the duration of pregnancy. The employee must submit a medical certificate to HR. This leave is separate from sick leave and does not affect the employee's sick leave balance.
+
+---
+
+## Bereavement Leave
+
+### Immediate Family
+
+Employees are entitled to 5 working days of paid bereavement leave in the event of the death of an immediate family member. Immediate family is defined as spouse or partner, children, parents, and siblings. The employee must notify their manager and HR at the earliest opportunity. Documentation such as a death certificate or obituary may be requested by HR.
+
+### Extended Family
+
+In the event of the death of an extended family member such as grandparents, in-laws, aunts, uncles, or first cousins, employees are entitled to 2 working days of paid bereavement leave. Additional unpaid leave or casual leave may be requested subject to manager discretion and available leave balance.
+
+### Additional Bereavement Support
+
+Employees who require more time off following bereavement may discuss options with their HR Business Partner. TechCorp recognises that grief varies and will make reasonable accommodations including flexible working arrangements, additional leave without pay, or access to the Employee Assistance Programme during this period.
+
+---
+
+## Leave Without Pay
+
+### Eligibility and Application
+
+Employees who have exhausted all available paid leave balances may apply for leave without pay (LWP) for genuine personal or medical circumstances. LWP must be applied for in advance through the HRMS portal and requires approval from both the reporting manager and HR. Retrospective LWP requests will only be considered in cases of documented emergencies.
+
+### Impact on Benefits and Entitlements
+
+Periods of leave without pay are not counted towards leave accrual. Salary, provident fund contributions, and other benefits are paused proportionately during LWP. A cumulative LWP of more than 10 days in a financial year may impact annual performance ratings, bonus eligibility, and increment cycles. Employees must be made aware of these implications before LWP is approved.
+
+### Extended Leave Without Pay
+
+Employees requiring an extended period of unpaid leave for personal, family, or medical reasons beyond what standard leave policies permit may apply for a sabbatical or career break. Such requests are subject to management discretion, role requirements, and business continuity considerations. A sabbatical of up to 6 months may be granted once every 3 years to employees who have completed at least 3 years of continuous service.
+
+---
+
+## Public Holidays
+
+### Declared Holidays
+
+TechCorp publishes an official list of public holidays at the beginning of each calendar year. These typically include national holidays, regional observances, and company-specific closure days. The holiday list may vary slightly by location and will be communicated separately to employees in different regions or countries.
+
+### Working on Public Holidays
+
+Employees who are required to work on a declared public holiday must receive prior written approval from their department head. Such employees are entitled to either compensatory off within 60 days or an additional day's pay at their basic daily rate, at the employee's choice. This must be documented in the HRMS portal within 5 working days of the holiday worked.
+
+---
+
+## Leave Application and Approval Process
+
+### Applying for Leave
+
+All leave must be applied for through the TechCorp HRMS portal. Employees must select the correct leave type, specify the dates, and provide a brief reason for the leave. The application is routed automatically to the reporting manager for approval. For planned leaves of 5 or more working days, employees are encouraged to apply at least 10 working days in advance.
+
+### Manager Approval
+
+Reporting managers are expected to review and respond to leave applications within 2 working days of submission. Approvals should consider team availability, project timelines, and business requirements. Leave cannot be rejected without a valid business reason. If a leave request is rejected, the manager must communicate the reason clearly and suggest alternative dates where possible.
+
+### Emergency Leave
+
+In cases of genuine emergency where advance notice is not possible, employees must notify their reporting manager by phone or message as soon as practicable. The formal leave application must be submitted in the HRMS portal within 2 working days of resumption. Emergency leave will be adjusted against the appropriate leave type based on the nature of the absence.
+
+---
+
+## Leave Encashment
+
+### Earned Leave Encashment
+
+Earned leave balances exceeding the carry-forward limit of 30 days will be automatically encashed at the end of the financial year at the employee's basic daily rate. Employees may also choose to encash up to 10 days of earned leave annually without resigning, subject to a minimum leave balance of 10 days being maintained after encashment. This request must be submitted to HR before March 15th of each financial year.
+
+### Encashment at Separation
+
+Upon resignation or retirement, employees are entitled to encashment of the full earned leave balance at the time of separation, calculated at the basic daily rate. Casual leaves and sick leaves are not encashed at separation. The encashment amount is included in the full and final settlement processed after the last working day.
+
+---
+
+## Policy Violations and Misuse
+
+### Misuse of Leave
+
+Leave is provided to support the genuine well-being and personal needs of employees. Misuse of leave — including falsification of medical certificates, applying for leave under false pretences, or consistently taking leave in patterns that disrupt the team — is a disciplinary matter. HR may investigate patterns of leave usage and take appropriate action including warnings, reduction in leave balance, or formal disciplinary proceedings.
+
+### Unapproved Absences
+
+Absence without approved leave for more than 3 consecutive working days without any communication to the manager or HR will be treated as abandonment of employment. TechCorp reserves the right to initiate termination proceedings in such cases after issuing a written notice to the employee's registered contact address.
